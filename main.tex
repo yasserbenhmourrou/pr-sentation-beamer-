@@ -1,5 +1,65 @@
+\documentclass[aspectratio=169]{beamer}
+
+% Packages
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage{array}
+\usepackage{booktabs}
+
+% Theme
+\usetheme{Madrid}
+
+% Colors
+\definecolor{titleblue}{RGB}{20,60,120}
+
+\setbeamercolor{title}{fg=titleblue}
+\setbeamercolor{frametitle}{fg=white,bg=titleblue}
+\setbeamercolor{structure}{fg=titleblue}
+
+% Python code style
+\lstset{
+    language=Python,
+    basicstyle=\ttfamily\small,
+    keywordstyle=\color{blue},
+    commentstyle=\color{gray},
+    stringstyle=\color{red},
+    showstringspaces=false,
+    breaklines=true
+}
+
+% Presentation information
+\title{Le Prompt Engineering}
+\subtitle{Présentation}
+\author{
+Hamza Abiad \and
+Yasser Benhmourrou \and
+Adam Ait Bihi \and
+Walid Qasdi
+}
+\institute{École Nationale de Technologie Avancée -- Dakhla}
+\date{\today}
+
+% Logo (décommentez si le fichier existe)
+% \titlegraphic{\includegraphics[width=2cm]{logo_enta_dakhla.png}}
+
+% Document
 \begin{document}
 
+% Title page
+\begin{frame}
+    \titlepage
+\end{frame}
+
+% Table of contents
+\begin{frame}{Plan de la présentation}
+    \tableofcontents
+\end{frame}
+
+% Chapters
 \input{chapitre1}
 \input{chapitre2}
 \input{chapitre3}
