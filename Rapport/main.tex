@@ -1,3 +1,4 @@
+
 \documentclass[12pt,a4paper,oneside]{report}
 
 %================ PACKAGES ================
@@ -102,34 +103,73 @@
 
 %================ COVER PAGE ================
 \begin{titlepage}
+\thispagestyle{empty}
+
 \begin{center}
 
-\vspace*{1cm}
+\vspace*{0.5cm}
 
-{\Large \textbf{ÉCOLE NATIONALE DE TECHNOLOGIE AVANCÉE}}\\[0.3cm]
-{\Large \textbf{ENTA -- DAKHLA}}\\[2cm]
+% LOGO ENTA
+\IfFileExists{logo-enta-dakhla.png}{
+    \includegraphics[width=13cm,height=3cm,keepaspectratio]
+    {logo-enta-dakhla.png}
+}{
+    \fbox{
+        \parbox[c][2cm][c]{6cm}{
+            \centering Logo ENTA Dakhla
+        }
+    }
+}
 
-\rule{\textwidth}{1pt}\\[0.5cm]
+\vspace{1.5cm}
 
-{\Huge \textbf{\color{titleblue} LE PROMPT ENGINEERING}}\\[0.5cm]
+% TITLE FRAME
+\begin{tcolorbox}[
+    colback=lightblue,
+    colframe=titleblue,
+    width=0.95\textwidth,
+    arc=3mm,
+    boxrule=1.2pt,
+    left=5mm,
+    right=5mm,
+    top=8mm,
+    bottom=8mm
+]
+\centering
+{\Huge\bfseries\color{titleblue}
+LE PROMPT ENGINEERING
+}
 
-{\Large Rapport de projet}\\[0.5cm]
+\vspace{0.5cm}
 
-\rule{\textwidth}{1pt}\\[2cm]
+{\large
+Comment communiquer efficacement avec une intelligence artificielle ?
+}
+\end{tcolorbox}
 
-\textbf{\Large Réalisé par :}\\[0.5cm]
+\vspace{1.5cm}
+
+{\Large\bfseries Rapport de projet}
+
+\vspace{1.5cm}
+
+\textbf{\Large Réalisé par :}
+
+\vspace{0.5cm}
 
 \begin{tabular}{c}
-Hamza Abiad\\
-Yasser Benhmourrou\\
-Adam Ait Bihi\\
+Hamza Abiad\\[0.2cm]
+Yasser Benhmourrou\\[0.2cm]
+Adam Ait Bihi\\[0.2cm]
 Walid Qasdi
 \end{tabular}
 
 \vfill
 
-\textbf{Établissement :} ENTA Dakhla\\[0.3cm]
-\textbf{Année universitaire :} 2026--2027\\[1cm]
+\textbf{Établissement :} ENTA -- Dakhla\\[0.3cm]
+\textbf{Année universitaire :} 2026--2027
+
+\vspace{1cm}
 
 \end{center}
 \end{titlepage}
