@@ -1,17 +1,220 @@
-\documentclass[12pt,a4paper]{report}
+\documentclass[12pt,a4paper,oneside]{report}
 
+%================ PACKAGES ================
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage[french]{babel}
+\usepackage{lmodern}
+\usepackage{geometry}
+\usepackage{xcolor}
 \usepackage{graphicx}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{listings}
+\usepackage{float}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{setspace}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{tcolorbox}
+\usepackage{ragged2e}
+\usepackage{amsmath}
 
+%================ PAGE SETTINGS ================
+\geometry{
+    left=2.5cm,
+    right=2.5cm,
+    top=2.5cm,
+    bottom=2.5cm
+}
+
+\onehalfspacing
+\setlength{\headheight}{15pt}
+
+%================ COLORS ================
+\definecolor{titleblue}{RGB}{20,60,110}
+\definecolor{lightblue}{RGB}{230,240,250}
+\definecolor{codegray}{RGB}{245,245,245}
+\definecolor{darkgreen}{RGB}{0,100,70}
+
+%================ HYPERREF ================
+\hypersetup{
+    colorlinks=true,
+    linkcolor=titleblue,
+    urlcolor=blue,
+    citecolor=darkgreen
+}
+
+%================ HEADERS AND FOOTERS ================
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{Le Prompt Engineering}
+\fancyhead[R]{ENTA -- Dakhla}
+\fancyfoot[L]{Groupe 4}
+\fancyfoot[R]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+%================ CHAPTER STYLE ================
+\titleformat{\chapter}[display]
+{\normalfont\huge\bfseries\color{titleblue}}
+{\chaptertitlename\ \thechapter}
+{15pt}
+{\Huge}
+
+%================ CODE STYLE ================
+\lstdefinestyle{pythonstyle}{
+    language=Python,
+    backgroundcolor=\color{codegray},
+    basicstyle=\ttfamily\small,
+    keywordstyle=\color{blue}\bfseries,
+    commentstyle=\color{darkgreen},
+    stringstyle=\color{red},
+    numbers=left,
+    numberstyle=\tiny\color{gray},
+    breaklines=true,
+    frame=single,
+    showstringspaces=false
+}
+
+\lstset{style=pythonstyle}
+
+%================ BOXES ================
+\newtcolorbox{importantbox}{
+    colback=lightblue,
+    colframe=titleblue,
+    arc=2mm,
+    boxrule=0.8pt,
+    title=Point important
+}
+
+\newtcolorbox{promptExampleBox}{
+    colback=gray!10,
+    colframe=darkgreen,
+    arc=2mm,
+    boxrule=0.8pt,
+    title=Exemple de prompt
+}
+
+%================ DOCUMENT ================
 \begin{document}
 
-\tableofcontents
+%================ COVER PAGE ================
+\begin{titlepage}
+\begin{center}
 
-\include{chapters/chapitre1}
-\include{chapters/chapitre2}
-\include{chapters/chapitre3}
-\include{chapters/chapitre4}
+\vspace*{1cm}
+
+{\Large \textbf{ÉCOLE NATIONALE DE TECHNOLOGIE AVANCÉE}}\\[0.3cm]
+{\Large \textbf{ENTA -- DAKHLA}}\\[2cm]
+
+\rule{\textwidth}{1pt}\\[0.5cm]
+
+{\Huge \textbf{\color{titleblue} LE PROMPT ENGINEERING}}\\[0.5cm]
+
+{\Large Rapport de projet}\\[0.5cm]
+
+\rule{\textwidth}{1pt}\\[2cm]
+
+\textbf{\Large Réalisé par :}\\[0.5cm]
+
+\begin{tabular}{c}
+Hamza Abiad\\
+Yasser Benhmourrou\\
+Adam Ait Bihi\\
+Walid Qasdi
+\end{tabular}
+
+\vfill
+
+\textbf{Établissement :} ENTA Dakhla\\[0.3cm]
+\textbf{Année universitaire :} 2026--2027\\[1cm]
+
+\end{center}
+\end{titlepage}
+
+%================ TABLE OF CONTENTS ================
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+
+%================ MAIN CONTENT ================
+\pagenumbering{arabic}
+
+\input{chapitre1}
+\input{chapitre2}
+\input{chapitre3}
+\input{chapitre4}
+
+%================ CONCLUSION ================
+\chapter*{Conclusion générale}
+\addcontentsline{toc}{chapter}{Conclusion générale}
+
+Le Prompt Engineering est devenu une compétence importante
+dans le domaine de l'intelligence artificielle. Il permet
+de communiquer efficacement avec les modèles d'intelligence
+artificielle afin d'obtenir des réponses plus précises,
+plus pertinentes et mieux structurées.
+
+À travers ce travail, nous avons présenté les concepts
+fondamentaux du Prompt Engineering, la structure d'un prompt
+efficace, les principales techniques de formulation ainsi
+que des applications pratiques.
+
+Nous avons également constaté que la qualité de la réponse
+dépend fortement de la qualité des instructions fournies
+au modèle. Un prompt clair, précis et bien organisé permet
+d'améliorer considérablement les résultats.
+
+En conclusion, le Prompt Engineering représente un outil
+essentiel pour exploiter efficacement les possibilités
+offertes par l'intelligence artificielle.
+
+%================ SUMMARY ================
+\chapter*{Résumé}
+\addcontentsline{toc}{chapter}{Résumé}
+
+Ce rapport présente le Prompt Engineering, une méthode
+qui consiste à concevoir et formuler des instructions
+destinées aux modèles d'intelligence artificielle.
+
+Il explique les éléments d'un prompt efficace, les
+différentes techniques de formulation et leur utilisation
+dans des situations pratiques.
+
+L'objectif principal est de comprendre comment rédiger
+des prompts clairs et précis afin d'obtenir des résultats
+de meilleure qualité.
+
+%================ BIBLIOGRAPHY ================
+\chapter*{Bibliographie et Webographie}
+\addcontentsline{toc}{chapter}{Bibliographie et Webographie}
+
+\begin{thebibliography}{9}
+
+\bibitem{openai}
+OpenAI,
+\textit{Prompt Engineering},
+Documentation officielle,
+\url{https://platform.openai.com/docs/guides/prompt-engineering}
+
+\bibitem{google}
+Google,
+\textit{Prompt Design Strategies},
+Documentation Google Cloud,
+\url{https://cloud.google.com/vertex-ai/generative-ai/docs/learn/prompts/introduction}
+
+\bibitem{python}
+Python Software Foundation,
+\textit{Python Documentation},
+\url{https://docs.python.org/3/}
+
+\bibitem{anthropic}
+Anthropic,
+\textit{Prompt Engineering Overview},
+\url{https://docs.anthropic.com/}
+
+\end{thebibliography}
 
 \end{document}
