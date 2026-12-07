@@ -1,0 +1,159 @@
+%================================================
+% CHAPITRE 3 : TECHNIQUES DE FORMULATION
+%================================================
+
+\chapter{Les techniques de formulation des prompts}
+
+\section{Introduction}
+
+Il existe plusieurs techniques permettant d'améliorer
+la formulation des prompts.
+
+Chaque technique possède ses propres caractéristiques
+et peut être utilisée selon la nature de la tâche demandée.
+
+Dans ce chapitre, nous présentons cinq techniques
+importantes du Prompt Engineering.
+
+\section{Zero-Shot Prompting}
+
+Le Zero-Shot Prompting consiste à demander au modèle
+d'effectuer une tâche sans lui fournir d'exemple préalable.
+
+Le modèle utilise directement ses connaissances
+pour produire une réponse.
+
+\begin{promptExampleBox}
+Traduis la phrase suivante en anglais :
+
+Bonjour, comment allez-vous ?
+\end{promptExampleBox}
+
+\textbf{Avantage :} cette technique est simple et rapide.
+
+\textbf{Limite :} le résultat peut être moins adapté
+lorsque la tâche est complexe ou très spécifique.
+
+\section{One-Shot Prompting}
+
+Le One-Shot Prompting consiste à fournir un seul exemple
+au modèle afin de lui montrer le format ou le style attendu.
+
+\begin{promptExampleBox}
+Exemple :
+
+Entrée : Bonjour
+Sortie : Hello
+
+Maintenant, traduis :
+
+Entrée : Merci
+\end{promptExampleBox}
+
+Le modèle utilise l'exemple fourni pour comprendre
+le type de transformation attendu.
+
+\section{Few-Shot Prompting}
+
+Le Few-Shot Prompting consiste à fournir plusieurs exemples
+avant de demander au modèle de réaliser une nouvelle tâche.
+
+\begin{promptExampleBox}
+Exemple 1 :
+Entrée : Bonjour
+Sortie : Hello
+
+Exemple 2 :
+Entrée : Merci
+Sortie : Thank you
+
+Exemple 3 :
+Entrée : Au revoir
+Sortie : Goodbye
+
+Maintenant :
+Entrée : Bonne nuit
+\end{promptExampleBox}
+
+Cette technique permet au modèle d'identifier un modèle
+à partir de plusieurs exemples.
+
+\section{Role Prompting}
+
+Le Role Prompting consiste à attribuer un rôle précis
+au modèle d'intelligence artificielle.
+
+Cela permet d'adapter le style, le vocabulaire
+et le niveau de la réponse.
+
+\begin{promptExampleBox}
+Agis comme un professeur de mathématiques.
+
+Explique la notion de dérivée à un étudiant débutant.
+Utilise des exemples simples et progressifs.
+\end{promptExampleBox}
+
+Cette technique est particulièrement utile dans
+l'éducation, la programmation et la rédaction.
+
+\section{Structured Prompting}
+
+Le Structured Prompting consiste à organiser les
+instructions dans une structure claire.
+
+Le prompt peut être divisé en plusieurs parties :
+rôle, contexte, objectif, contraintes et format de sortie.
+
+\begin{promptExampleBox}
+Rôle : Tu es un professeur d'informatique.
+
+Contexte : Je suis débutant en Python.
+
+Objectif : Explique les listes en Python.
+
+Contraintes :
+- Utilise un langage simple.
+- Donne trois exemples.
+- Explique chaque instruction.
+
+Format :
+1. Définition
+2. Syntaxe
+3. Exemples
+4. Exercice corrigé
+\end{promptExampleBox}
+
+Cette technique facilite la compréhension de la demande
+et permet d'obtenir une réponse bien organisée.
+
+\section{Tableau comparatif des techniques}
+
+\begin{table}[H]
+\centering
+\caption{Comparaison des techniques de Prompt Engineering}
+\small
+\begin{tabular}{|p{3cm}|p{5cm}|p{5cm}|}
+\hline
+\textbf{Technique} & \textbf{Principe} & \textbf{Utilisation}\\
+\hline
+Zero-Shot & Aucun exemple fourni & Tâches simples\\
+\hline
+One-Shot & Un seul exemple fourni & Montrer un format précis\\
+\hline
+Few-Shot & Plusieurs exemples fournis & Reconnaître un modèle\\
+\hline
+Role Prompting & Attribution d'un rôle & Adapter le style de réponse\\
+\hline
+Structured Prompting & Instructions organisées & Tâches détaillées\\
+\hline
+\end{tabular}
+\end{table}
+
+\section{Conclusion}
+
+Les différentes techniques de formulation permettent
+d'adapter les prompts aux besoins de l'utilisateur.
+
+Le choix de la technique dépend de la complexité
+de la tâche, du niveau de précision attendu et du type
+de résultat souhaité.
