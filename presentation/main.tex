@@ -1,134 +1,54 @@
 
-\documentclass[aspectratio=169]{beamer}
+\documentclass{beamer}
 
-% =========================
-% Packages
-% =========================
+
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage[french]{babel}
 \usepackage{graphicx}
-\usepackage{xcolor}
 \usepackage{listings}
-\usepackage{array}
-\usepackage{booktabs}
-
-% =========================
-% Theme
-% =========================
 \usetheme{Madrid}
 
-% =========================
-% Colors
-% =========================
-\definecolor{titleblue}{RGB}{20,60,120}
 
-\setbeamercolor{title}{fg=white}
-\setbeamercolor{frametitle}{fg=white,bg=titleblue}
-\setbeamercolor{structure}{fg=titleblue}
-\setbeamercolor{coverbox}{fg=white,bg=titleblue}
-
-% =========================
-% Python code style
-% =========================
-\lstset{
-    language=Python,
-    basicstyle=\ttfamily\small,
-    keywordstyle=\color{blue},
-    commentstyle=\color{gray},
-    stringstyle=\color{red},
-    showstringspaces=false,
-    breaklines=true
-}
-
-% =========================
-% Presentation information
-% =========================
 \title{Le Prompt Engineering}
 
 \subtitle{
-Comment communiquer efficacement avec une intelligence artificielle ?
+	Comment communiquer efficacement avec une intelligence artificielle ?
 }
 
 \author{
-Hamza Abiad \and
-Yasser Benhmourrou \and
-Adam Ait Bihi \and
-Walid Qasdi
+	Hamza Abiad \and
+	Yasser Benhmourrou \and
+	Adam Ait Bihi \and
+	Walid Qasdi
 }
 
 \institute{
-École Nationale de Technologie Avancée -- Dakhla
+	École Nationale de Technologie Avancée -- Dakhla
 }
 
 \date{\today}
 
-% =========================
-% Document
-% =========================
 \begin{document}
-
-% =========================
-% Page de garde
-% =========================
-\begin{frame}[plain]
-    \centering
-
-    % Logo ENTA
-    \includegraphics[
-        width=0.68\textwidth,
-        height=1.8cm,
-        keepaspectratio
-    ]{figures/logo-enta-dakhla.png}
-
-    \vspace{0.65cm}
-
-    % Titre dans un cadre bleu
-    \begin{beamercolorbox}[
-        wd=0.94\paperwidth,
-        sep=1em,
-        center,
-        rounded=true,
-        shadow=true
-    ]{coverbox}
-
-        {\Huge\bfseries
-        Le Prompt Engineering}
-
-        \vspace{0.35cm}
-
-        {\Large
-        Comment communiquer efficacement avec une intelligence artificielle ?
-        }
-
-    \end{beamercolorbox}
-
-    \vspace{1.3cm}
-
-    % Membres du groupe
-    {\large\bfseries
-    Réalisé par : Hamza Abiad -- Yasser Benhmourrou --
-    Adam Ait Bihi -- Walid Qasdi
-    }
-
-\end{frame}
-
-% =========================
-% Plan de la présentation
-% =========================
-\begin{frame}{Plan de la présentation}
-    \tableofcontents
-\end{frame}
-
-% =========================
-% Chapters
-% =========================
-\input{chapters/chapitre1}
-\input{chapters/chapitre2}
-\input{chapters/chapitre3}
-\input{chapters/chapitre4}
-
-% =========================
-% End
-% =========================
+	
+	
+	\begin{frame}[plain]
+		
+		\includegraphics[width=0.85\textwidth]{figures/logo-enta-dakhla.png}
+		
+		\titlepage
+		
+	\end{frame}
+	
+	
+	\begin{frame}{Plan de la présentation}
+		\tableofcontents
+	\end{frame}
+	
+	
+	\input{chapters/chapitre1}
+	\input{chapters/chapitre2}
+	\input{chapters/chapitre3}
+	\input{chapters/chapitre4}
+	
 \end{document}
