@@ -1,133 +1,28 @@
-%================================================
-% CHAPITRE 2 : STRUCTURE D'UN PROMPT EFFICACE
-%================================================
+\section{\textcolor{bleufonce}{Structure d'un prompt efficace}}
 
-\chapter{Structure d'un prompt efficace}
+Un prompt efficace peut contenir plusieurs éléments qui permettent de
+préciser la demande.
 
-\section{Introduction}
+\subsection{\textcolor{bleu}{Le contexte}}
 
-La qualité d'une réponse générée par un modèle
-d'intelligence artificielle dépend en grande partie
-de la manière dont la demande est formulée.
+Le contexte présente la situation et les besoins de l'utilisateur.
+Exemple : \textit{Je suis un étudiant débutant en programmation Python.}
 
-Un prompt efficace doit être clair, précis et organisé.
-Il doit fournir au modèle les informations nécessaires
-pour comprendre la tâche demandée.
+\subsection{\textcolor{bleu}{Le rôle}}
 
-\section{Les éléments principaux d'un prompt}
+Le rôle indique la fonction que l'intelligence artificielle doit adopter.
+Exemple : \textit{Tu es un professeur spécialisé en programmation Python.}
 
-Un prompt efficace peut contenir plusieurs éléments.
+\subsection{\textcolor{bleu}{La tâche}}
 
-\subsection{Le contexte}
+La tâche représente l'action que l'intelligence artificielle doit effectuer.
+Exemple : \textit{Explique la différence entre une liste et un tuple en Python.}
 
-Le contexte permet de présenter la situation et de donner
-au modèle les informations nécessaires pour comprendre
-la demande.
+\subsection{\textcolor{bleu}{Les contraintes et les exemples}}
 
-\begin{promptExampleBox}
-Je suis étudiant en première année d'informatique
-et je souhaite comprendre les bases du langage Python.
-\end{promptExampleBox}
+Les contraintes précisent les règles à respecter, comme le niveau de
+difficulté, la longueur ou le format de la réponse. Les exemples permettent
+de montrer le résultat attendu.
 
-\subsection{Le rôle}
-
-Le rôle consiste à demander au modèle d'adopter un rôle
-ou une spécialité particulière.
-
-\begin{promptExampleBox}
-Agis comme un professeur spécialisé en programmation Python.
-\end{promptExampleBox}
-
-\subsection{La tâche}
-
-La tâche décrit précisément ce que le modèle doit réaliser.
-
-\begin{promptExampleBox}
-Explique la différence entre une variable et une fonction
-en Python.
-\end{promptExampleBox}
-
-\subsection{Les contraintes}
-
-Les contraintes définissent les règles à respecter
-dans la réponse : longueur, langue, niveau ou format.
-
-\begin{promptExampleBox}
-Utilise un langage simple, donne deux exemples
-et limite ta réponse à 200 mots.
-\end{promptExampleBox}
-
-\subsection{Les exemples}
-
-Les exemples permettent de montrer au modèle le type
-de résultat attendu.
-
-\begin{promptExampleBox}
-Exemple de format attendu :
-
-Définition :
-Explication :
-Exemple :
-\end{promptExampleBox}
-
-\section{Exemple d'un prompt mal formulé}
-
-\begin{promptExampleBox}
-Explique Python.
-\end{promptExampleBox}
-
-Ce prompt est trop général. Il ne précise ni le niveau
-de l'utilisateur, ni les notions à expliquer, ni le format
-de la réponse souhaitée.
-
-\section{Exemple d'un prompt bien formulé}
-
-\begin{promptExampleBox}
-Agis comme un professeur d'informatique.
-
-Je suis débutant en programmation.
-Explique les fonctions en Python avec des mots simples.
-
-Présente :
-\begin{itemize}
-    \item Une définition.
-    \item La syntaxe générale.
-    \item Deux exemples pratiques.
-\end{itemize}
-
-Termine par un petit exercice corrigé.
-\end{promptExampleBox}
-
-Ce prompt est plus efficace parce qu'il précise le rôle,
-le contexte, la tâche et le format attendu.
-
-\section{Comparaison}
-
-\begin{table}[H]
-\centering
-\caption{Comparaison entre un prompt simple et un prompt efficace}
-\begin{tabular}{|p{4cm}|p{5cm}|p{5cm}|}
-\hline
-\textbf{Critère} & \textbf{Prompt simple} & \textbf{Prompt efficace}\\
-\hline
-Contexte & Absent & Bien défini\\
-\hline
-Rôle & Non précisé & Précisé\\
-\hline
-Tâche & Générale & Claire et détaillée\\
-\hline
-Contraintes & Absentes & Définies\\
-\hline
-Résultat & Peu précis & Plus adapté au besoin\\
-\hline
-\end{tabular}
-\end{table}
-
-\section{Conclusion}
-
-La structure d'un prompt joue un rôle important dans
-la qualité des résultats obtenus.
-
-L'utilisation du contexte, du rôle, de la tâche,
-des contraintes et des exemples permet de formuler
-des instructions plus efficaces.
+Un prompt bien construit peut donc combiner le contexte, le rôle, la tâche,
+les contraintes et des exemples.
