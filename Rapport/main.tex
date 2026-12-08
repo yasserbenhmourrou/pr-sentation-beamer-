@@ -1,260 +1,43 @@
+\documentclass[12pt,a4paper]{article}
 
-\documentclass[12pt,a4paper,oneside]{report}
-
-%================ PACKAGES ================
-\usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
 \usepackage[french]{babel}
-\usepackage{lmodern}
-\usepackage{geometry}
-\usepackage{xcolor}
+\usepackage{lipsum}
 \usepackage{graphicx}
-\usepackage{array}
-\usepackage{booktabs}
-\usepackage{longtable}
-\usepackage{listings}
-\usepackage{float}
-\usepackage{fancyhdr}
-\usepackage{titlesec}
-\usepackage{setspace}
-\usepackage{hyperref}
-\usepackage{enumitem}
-\usepackage{tcolorbox}
-\usepackage{ragged2e}
-\usepackage{amsmath}
+\usepackage[table]{xcolor}
 
-%================ PAGE SETTINGS ================
-\geometry{
-    left=2.5cm,
-    right=2.5cm,
-    top=2.5cm,
-    bottom=2.5cm
+\definecolor{bleufonce}{RGB}{25,55,95}
+\definecolor{bleu}{RGB}{35,105,160}
+\definecolor{bleuclair}{RGB}{220,235,247}
+
+\title{
+    \includegraphics[width=0.82\textwidth]{logo-enta-dakhla.png}
+    \\[0.8cm]
+    \textcolor{bleufonce}{\textbf{Le Prompt Engineering}}\\
+    \large Comment communiquer efficacement avec une intelligence artificielle ?
 }
 
-\onehalfspacing
-\setlength{\headheight}{15pt}
-
-%================ COLORS ================
-\definecolor{titleblue}{RGB}{20,60,110}
-\definecolor{lightblue}{RGB}{230,240,250}
-\definecolor{codegray}{RGB}{245,245,245}
-\definecolor{darkgreen}{RGB}{0,100,70}
-
-%================ HYPERREF ================
-\hypersetup{
-    colorlinks=true,
-    linkcolor=titleblue,
-    urlcolor=blue,
-    citecolor=darkgreen
+\author{
+Hamza Abiad \and
+Yasser Benhmourrou \and
+Adam Ait Bihi \and
+Walid Qasdi
 }
 
-%================ HEADERS AND FOOTERS ================
-\pagestyle{fancy}
-\fancyhf{}
-\fancyhead[L]{Le Prompt Engineering}
-\fancyhead[R]{ENTA -- Dakhla}
-\fancyfoot[L]{Groupe 4}
-\fancyfoot[R]{\thepage}
-\renewcommand{\headrulewidth}{0.4pt}
+\date{Année universitaire 2026--2027}
 
-%================ CHAPTER STYLE ================
-\titleformat{\chapter}[display]
-{\normalfont\huge\bfseries\color{titleblue}}
-{\chaptertitlename\ \thechapter}
-{15pt}
-{\Huge}
-
-%================ CODE STYLE ================
-\lstdefinestyle{pythonstyle}{
-    language=Python,
-    backgroundcolor=\color{codegray},
-    basicstyle=\ttfamily\small,
-    keywordstyle=\color{blue}\bfseries,
-    commentstyle=\color{darkgreen},
-    stringstyle=\color{red},
-    numbers=left,
-    numberstyle=\tiny\color{gray},
-    breaklines=true,
-    frame=single,
-    showstringspaces=false
-}
-
-\lstset{style=pythonstyle}
-
-%================ BOXES ================
-\newtcolorbox{importantbox}{
-    colback=lightblue,
-    colframe=titleblue,
-    arc=2mm,
-    boxrule=0.8pt,
-    title=Point important
-}
-
-\newtcolorbox{promptExampleBox}{
-    colback=gray!10,
-    colframe=darkgreen,
-    arc=2mm,
-    boxrule=0.8pt,
-    title=Exemple de prompt
-}
-
-%================ DOCUMENT ================
 \begin{document}
 
-%================ COVER PAGE ================
-\begin{titlepage}
-\thispagestyle{empty}
+\maketitle
 
-\begin{center}
-
-\vspace*{0.5cm}
-
-% LOGO ENTA
-\IfFileExists{logo-enta-dakhla.png}{
-    \includegraphics[width=13cm,height=3cm,keepaspectratio]
-    {logo-enta-dakhla.png}
-}{
-    \fbox{
-        \parbox[c][2cm][c]{6cm}{
-            \centering Logo ENTA Dakhla
-        }
-    }
-}
-
-\vspace{1.5cm}
-
-% TITLE FRAME
-\begin{tcolorbox}[
-    colback=lightblue,
-    colframe=titleblue,
-    width=0.95\textwidth,
-    arc=3mm,
-    boxrule=1.2pt,
-    left=5mm,
-    right=5mm,
-    top=8mm,
-    bottom=8mm
-]
-\centering
-{\Huge\bfseries\color{titleblue}
-LE PROMPT ENGINEERING
-}
-
-\vspace{0.5cm}
-
-{\large
-Comment communiquer efficacement avec une intelligence artificielle ?
-}
-\end{tcolorbox}
-
-\vspace{1.5cm}
-
-{\Large\bfseries Rapport de projet}
-
-\vspace{1.5cm}
-
-\textbf{\Large Réalisé par :}
-
-\vspace{0.5cm}
-
-\begin{tabular}{c}
-Hamza Abiad\\[0.2cm]
-Yasser Benhmourrou\\[0.2cm]
-Adam Ait Bihi\\[0.2cm]
-Walid Qasdi
-\end{tabular}
-
-\vfill
-
-\textbf{Établissement :} ENTA -- Dakhla\\[0.3cm]
-\textbf{Année universitaire :} 2026--2027
-
-\vspace{1cm}
-
-\end{center}
-\end{titlepage}
-
-%================ TABLE OF CONTENTS ================
-\pagenumbering{roman}
+\newpage
 \tableofcontents
-\clearpage
+\newpage
 
-%================ MAIN CONTENT ================
-\pagenumbering{arabic}
-
-\input{chapitre1}
-\input{chapitre2}
-\input{chapitre3}
-\input{chapitre4}
-
-%================ CONCLUSION ================
-\chapter*{Conclusion générale}
-\addcontentsline{toc}{chapter}{Conclusion générale}
-
-Le Prompt Engineering est devenu une compétence importante
-dans le domaine de l'intelligence artificielle. Il permet
-de communiquer efficacement avec les modèles d'intelligence
-artificielle afin d'obtenir des réponses plus précises,
-plus pertinentes et mieux structurées.
-
-À travers ce travail, nous avons présenté les concepts
-fondamentaux du Prompt Engineering, la structure d'un prompt
-efficace, les principales techniques de formulation ainsi
-que des applications pratiques.
-
-Nous avons également constaté que la qualité de la réponse
-dépend fortement de la qualité des instructions fournies
-au modèle. Un prompt clair, précis et bien organisé permet
-d'améliorer considérablement les résultats.
-
-En conclusion, le Prompt Engineering représente un outil
-essentiel pour exploiter efficacement les possibilités
-offertes par l'intelligence artificielle.
-
-%================ SUMMARY ================
-\chapter*{Résumé}
-\addcontentsline{toc}{chapter}{Résumé}
-
-Ce rapport présente le Prompt Engineering, une méthode
-qui consiste à concevoir et formuler des instructions
-destinées aux modèles d'intelligence artificielle.
-
-Il explique les éléments d'un prompt efficace, les
-différentes techniques de formulation et leur utilisation
-dans des situations pratiques.
-
-L'objectif principal est de comprendre comment rédiger
-des prompts clairs et précis afin d'obtenir des résultats
-de meilleure qualité.
-
-%================ BIBLIOGRAPHY ================
-\chapter*{Bibliographie et Webographie}
-\addcontentsline{toc}{chapter}{Bibliographie et Webographie}
-
-\begin{thebibliography}{9}
-
-\bibitem{openai}
-OpenAI,
-\textit{Prompt Engineering},
-Documentation officielle,
-\url{https://platform.openai.com/docs/guides/prompt-engineering}
-
-\bibitem{google}
-Google,
-\textit{Prompt Design Strategies},
-Documentation Google Cloud,
-\url{https://cloud.google.com/vertex-ai/generative-ai/docs/learn/prompts/introduction}
-
-\bibitem{python}
-Python Software Foundation,
-\textit{Python Documentation},
-\url{https://docs.python.org/3/}
-
-\bibitem{anthropic}
-Anthropic,
-\textit{Prompt Engineering Overview},
-\url{https://docs.anthropic.com/}
-
-\end{thebibliography}
+\input{chap1}
+\input{chap2}
+\input{chap3}
+\input{chap4}
 
 \end{document}
